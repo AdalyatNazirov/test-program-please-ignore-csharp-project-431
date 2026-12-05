@@ -1,4 +1,7 @@
+.PHONY: install setup run-dist run lint lint-fix
+
 install:
+	dotnet tool restore
 	dotnet restore src/App
 
 setup: install
@@ -9,3 +12,9 @@ run-dist:
 
 run:
 	dotnet run --project src/App
+
+lint:
+	dotnet csharpier check .
+
+lint-fix:
+	dotnet csharpier format .
