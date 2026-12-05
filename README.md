@@ -31,6 +31,10 @@ make run-dist
 
 [Демонстрация победы и поражения на asciinema](https://asciinema.org/a/EeuTwNYLQIsFIZKW)
 
+Выберите `3` для игры «Калькулятор». Вычислите значение каждого выражения и введите результат. Для победы нужно дать три правильных ответа подряд.
+
+[Демонстрация игры «Калькулятор» на asciinema](https://asciinema.org/a/x3rNKFEUxe3Baauc)
+
 ---
 
 <details>

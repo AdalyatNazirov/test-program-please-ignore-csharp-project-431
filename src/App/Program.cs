@@ -4,6 +4,7 @@ using App.Games;
 Console.WriteLine("Please enter the game number and press Enter.");
 Console.WriteLine("1 - Greet");
 Console.WriteLine("2 - Even");
+Console.WriteLine("3 - Calc");
 Console.WriteLine("0 - Exit");
 
 Console.Write("Your choice: ");
@@ -18,6 +19,10 @@ switch (userChoice)
 
     case "2":
         Even.Play();
+        break;
+
+    case "3":
+        Calc.Play();
         break;
 
     case "0":
