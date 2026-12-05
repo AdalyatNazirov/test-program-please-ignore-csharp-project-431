@@ -483,3 +483,6 @@ $RECYCLE.BIN/
 
 # Hexlet
 [Dd]ist
+
+# Asciinema recordings
+*.cast
