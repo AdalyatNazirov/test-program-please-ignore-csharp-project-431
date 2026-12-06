@@ -7,6 +7,7 @@ Console.WriteLine("2 - Even");
 Console.WriteLine("3 - Calc");
 Console.WriteLine("4 - Gcd");
 Console.WriteLine("5 - Progression");
+Console.WriteLine("6 - Prime");
 Console.WriteLine("0 - Exit");
 
 Console.Write("Your choice: ");
@@ -33,6 +34,10 @@ switch (userChoice)
 
     case "5":
         Progression.Play();
+        break;
+
+    case "6":
+        Prime.Play();
         break;
 
     case "0":
