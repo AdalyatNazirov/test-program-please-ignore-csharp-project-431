@@ -1,5 +1,6 @@
 namespace App.Games;
 
+/// <summary>The arithmetic progression game.</summary>
 public class Progression
 {
     private const int Min = 1;
@@ -27,6 +28,7 @@ public class Progression
         return [String.Join(" ", progression).Trim(), replacementItem];
     }
 
+    /// <summary>Starts a game of finding missing terms in arithmetic progressions.</summary>
     public static void Play()
     {
         const string description = "What number is missing in the progression?";

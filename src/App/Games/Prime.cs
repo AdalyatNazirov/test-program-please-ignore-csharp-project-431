@@ -1,5 +1,6 @@
 namespace App.Games;
 
+/// <summary>The prime-number game.</summary>
 public class Prime
 {
     private const int Min = 1;
@@ -30,6 +31,7 @@ public class Prime
         return true;
     }
 
+    /// <summary>Starts a game of identifying prime numbers.</summary>
     public static void Play()
     {
         const string description = "Answer 'yes' if given number is prime. Otherwise answer 'no'.";

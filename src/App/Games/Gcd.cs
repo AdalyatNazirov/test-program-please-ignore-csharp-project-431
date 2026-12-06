@@ -1,5 +1,6 @@
 namespace App.Games;
 
+/// <summary>The greatest common divisor game.</summary>
 public class Gcd
 {
     private const int Min = 1;
@@ -18,6 +19,7 @@ public class Gcd
         return op1 % op2 == 0 ? op2 : Calc(op2, op1 % op2);
     }
 
+    /// <summary>Starts a game of finding the greatest common divisor of two numbers.</summary>
     public static void Play()
     {
         const string description = "Find the greatest common divisor of given numbers.";

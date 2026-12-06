@@ -1,5 +1,6 @@
 namespace App.Games;
 
+/// <summary>The arithmetic game.</summary>
 public static class Calc
 {
     private static readonly Dictionary<string, Func<int, int, int>> Operations = new()
@@ -22,6 +23,7 @@ public static class Calc
         return [$"{operand1} {entry.Key} {operand2}", entry.Value(operand1, operand2).ToString()];
     }
 
+    /// <summary>Starts a game of solving arithmetic expressions.</summary>
     public static void Play()
     {
         const string description = "What is the result of the expression?";

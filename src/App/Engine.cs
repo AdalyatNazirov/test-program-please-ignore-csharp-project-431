@@ -1,9 +1,14 @@
 namespace App;
 
+/// <summary>Runs the shared console game flow.</summary>
 public static class Engine
 {
+    /// <summary>Gets the number of rounds each game prepares.</summary>
     public static int RoundCount => 3;
 
+    /// <summary>Plays the supplied rounds and reports the outcome.</summary>
+    /// <param name="description">The rules shown to the player.</param>
+    /// <param name="questionsAndAnswers">One row per round, with the question first and answer second.</param>
     public static void Run(string description, string[,] questionsAndAnswers)
     {
         Console.WriteLine("Welcome to the Brain Games!");
