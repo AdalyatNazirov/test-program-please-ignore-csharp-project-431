@@ -6,6 +6,7 @@ Console.WriteLine("1 - Greet");
 Console.WriteLine("2 - Even");
 Console.WriteLine("3 - Calc");
 Console.WriteLine("4 - Gcd");
+Console.WriteLine("5 - Progression");
 Console.WriteLine("0 - Exit");
 
 Console.Write("Your choice: ");
@@ -28,6 +29,10 @@ switch (userChoice)
 
     case "4":
         Gcd.Play();
+        break;
+
+    case "5":
+        Progression.Play();
         break;
 
     case "0":
