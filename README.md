@@ -35,6 +35,10 @@ make run-dist
 
 [Демонстрация игры «Калькулятор» на asciinema](https://asciinema.org/a/x3rNKFEUxe3Baauc)
 
+Выберите `4` для игры «НОД». Найдите наибольший общий делитель двух чисел и введите ответ. Для победы нужно дать три правильных ответа подряд.
+
+[Демонстрация игры «НОД» на asciinema](https://asciinema.org/a/GiSl0wQRgZAFBfR6)
+
 ---
 
 <details>
